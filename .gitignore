@@ -40,6 +40,7 @@ src/generated/prisma
 
 # playwright mcp local artifacts
 .playwright-mcp/
+playwright-mcp/
 
 # typescript
 *.tsbuildinfo
